@@ -39,9 +39,9 @@ After you plucked up the courage to buy musical instruments for every child in @
 The Debate
 1. Noteworthy conservationist @@RANDOM_FIRST_NAME@@ Da Capo waltzes into the room with a violin. "If we keep cutting down trees at this rate, sooner or later we'll have none left!" @@HE@@ composes @@HIM@@self. "@@LEADER@@, we must establish some long-term reserve forests for instrument building in order to preserve our environment. In the meantime, let's fine-tune regulations on how many trees can be cut down to scale back the destruction of our forests. It may dampen the industry's tempo somewhat, but it's the only way to keep our forests safe and sound!"
 
-2. TBD
+*2. "No need to fret, there's always another solution," pitches sharply-dressed sound engineer @@RANDOM_FIRST_NAME@@ Largo, speaking in a thick accent very slowly whilst struggling to hoist a double bass. "The key to both protecting our forests and enhancing the music industry is electronic instruments! We can go back to the drawing board and string together some new designs for instruments to be made with carbon fiber. Hey presto! There's no need to harp on the details — subsidizing electronic instrument manufacturers would be instrumental for the amplification of our baroque-n music industry!" [[color=blue]Computers are legal? TBD[/color]]
 
-3. "No need to fret, there's always another solution," pitches sharply-dressed sound engineer @@RANDOM_FIRST_NAME@@ Largo, speaking in a thick accent very slowly whilst struggling to hoist a double bass. "The key to both protecting our forests and enhancing the music industry is carbon fiber! We can go back to the drawing board and string together some new designs for instruments to be made with acoustic enhancing polymers. Hey presto! There's no need to harp on the details — subsidizing carbon fiber manufacturers would be instrumental for the amplification of our baroque-n music industry!"
+*3. "No need to fret, there's always another solution," pitches sharply-dressed sound engineer @@RANDOM_FIRST_NAME@@ Largo, speaking in a thick accent very slowly whilst struggling to hoist a double bass. "The key to both protecting our forests and enhancing the music industry is carbon fiber! We can go back to the drawing board and string together some new designs for instruments to be made with acoustic enhancing polymers. Hey presto! There's no need to harp on the details — subsidizing carbon fiber manufacturers would be instrumental for the amplification of our baroque-n music industry!" [[color=red]Computers are not legal? TBD[/color]]
 
 4. "Our instrument building techniques are rooted in tradition," notes master craftsman Fred Choppin, wielding an axe-shaped guitar. "Improvising instrument composition would rock the foundations of our whole profession. What we really need is to expand production! Why stop at children? [i]Every[/i] citizen deserves an instrument... or two, even! Let's branch out to the forests of northern @@NAME@@, cut down every tree in sight and drum up more excitement for classical music!"
 
@@ -67,8 +67,17 @@ The Debate
 4. @@RANDOM_NAME_3@@, an alternative medicine researcher, hands you a flyer titled [i]Tapeworms and Me[/i] before commenting, "Why not get rid of these pesky reactions altogether? Luckily, my scientists may have found a solution — parasitic worms! We've found that they produce chemicals that inhibit your immune system just enough to prevent allergies and other autoimmune diseases. All we need are some golden coins, a couple of test subjects, and your endorsement. Think of how glorious it'll be to ship @@LEADER@@'s Therapeutic Tapeworms all over not just @@NAME@@, but @@REGION@@!"
 
 [hr][/hr]
-[b][anchor=1874]#1874[/anchor]: TBD[/b]
+[b][anchor=1874]#1874[/anchor]: A Boring Issue [Free Space of Pluto, Kractero; ed: Kractero][/b]
 
+The Issue
+Bore, a computer network initially created for national intelligence, has become increasingly popular among technically savvy @@DEMONYM_PLURAL@@, making life more difficult for that same national intelligence that created it. Its "Scallion Routing" system, makes it difficult to track an individual user, sparking concerns that the anonymity it provides may be enabling criminal operations.
+
+The Debate
+1. "We all know that anonymity is just another means to conduct crime," states government security advisor @@RANDOM_NAME@@, "This makes anybody using Bore suspicious. The only way we can fish out these cyber-criminals is by coercing the individuals running these Bore sites to allow us to discreetly monitor their traffic, and catching those dumb enough to connect to them. The police can take care of the rest."
+
+2. "Look, just because some bad people use Bore does not mean it is an evil tool!" yells privacy advocate @@RANDOM_NAME@@. "Tools like Bore, VPNs, and privacy controls are necessary to maintain our freedom and privacy on the internet. Bore can protect our citizens from foreign surveillance and encourage investigative journalism! @@NAME@@ should encourage more volunteers to run relays, and provide generous incentives for those who do. The rights of our citizens are worth paying for."
+
+3. "Our civilians still believe in fantastical terms and quaint notions like 'privacy' in the age of the internet," whispers a voice coming from a hidden camera in the room, presumably from your Minister of Surveillance. "Let's just end this pathetic charade. Nothing to fear, nothing to hide, after all. Monitor all internet traffic within our borders, make an example out of those who try to and hide, and reap the benefits of a much... safer nation. It'll catch cybercriminals, weirdos, and maybe get those parasites we call kids off the internet for once."
 
 [hr][/hr]
 [b][anchor=1875]#1875[/anchor]: TBD[/b]
